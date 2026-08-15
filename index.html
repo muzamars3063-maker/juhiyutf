@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Vizitka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="form-box">
+
+            <h1>QR – vizitka yaratish</h1>
+
+            <h3>Ma'lumotlarni to'ldiring</h3>
+
+            <input type="text" id="name" placeholder="Ism va familiya">
+            <input type="text" id="phone" placeholder="Telefon raqami">
+            <input type="text" id="website" placeholder="Veb-sayt">
+            <input type="email" id="email" placeholder="Elektron pochta">
+            <input type="text" id="job" placeholder="Kasb / lavozim">
+            <input type="text" id="address" placeholder="Manzil">
+
+            <button id="generateBtn">
+                Generatsiya qilish
+            </button>
+
+        </div>
+
+
+        
+        <div class="qr-box">
+
+            <h2>Sizning QR-kodingiz</h2>
+
+            <div class="qr-container">
+                <div id="qrcode"></div>
+            </div>
+
+            <div class="buttons">
+
+                <button id="downloadBtn">
+                    ↓ PNG yuklab olish
+                </button>
+
+                <button id="shareBtn">
+                    ↗ Ulashish
+                </button>
+
+            </div>
+
+            <h3>QR ichida:</h3>
+
+            <pre id="vcard">Ma'lumot kiriting...</pre>
+
+        </div>
+
+        <div class="phone">
+            <div class="phone-screen">
+                <div class="time">17:20</div>
+                <div class="avatar">
+                    👤
+                </div>
+                <h2 id="previewName">
+                    Ism Familiya
+                </h2>
+                <div class="phone-icons">
+                    <span>💬</span>
+                    <span>📞</span>
+                    <span>🎥</span>
+                    <span>✉️</span>
+                </div>
+
+                <hr>
+
+                <div class="info">
+
+                    <small>telefon</small>
+                    <p id="previewPhone">
+                        +998 90 123-45-67
+                    </p>
+
+                    <small>e-mail</small>
+                    <p id="previewEmail">
+                        email@example.com
+                    </p>
+
+                    <small>veb-sayt</small>
+                    <p id="previewWebsite">
+                        https://example.com
+                    </p>
+
+                    <small>manzil</small>
+                    <p id="previewAddress">
+                        Toshkent, O'zbekiston
+                    </p>
+
+                    <small>lavozim</small>
+                    <p id="previewJob">
+                        IT mutaxassis
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="srcipt.js"></script>
+</body>
+</html>
